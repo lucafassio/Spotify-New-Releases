@@ -7,7 +7,7 @@ Como usar los nombres: en el prototipo, el boton **Nombres** de la barra de abaj
 `N`) marca cada elemento. Al pasar el mouse muestra el nombre y la ruta completa, por ejemplo
 `Panel > Columna izquierda > Fila de playlist`. Un click copia el nombre. Para pedir un
 cambio alcanza con "en la Fila de playlist, ...". Si un nombre choca con el glosario de
-`CONTEXT.md`, gana el glosario y se renombra aca.
+`GLOSSARY.md`, gana el glosario y se renombra aca.
 
 Estado: base definida (#10). Layout base elegido en #7 (ronda 4, dashboard fijo); pulido visual pendiente.
 

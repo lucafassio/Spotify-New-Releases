@@ -4,7 +4,7 @@ How the engineering skills should consume this repo's domain documentation.
 
 ## Before exploring, read these
 
-- **`CONTEXT.md`** — glossary / ubiquitous language for the project.
+- **`GLOSSARY.md`** — glossary / ubiquitous language for the project.
 - **`docs/adr/`** — read ADRs that touch the area you're about to work in.
 
 If any of these files don't exist, **proceed silently**. The `/domain-modeling` skill creates them
@@ -16,7 +16,7 @@ Single-context repo:
 
 ```
 /
-├── CONTEXT.md
+├── GLOSSARY.md
 ├── docs/
 │   ├── adr/
 │   │   └── NNNN-short-slug.md
@@ -28,7 +28,7 @@ Single-context repo:
 
 ## Use the glossary's vocabulary
 
-When your output names a domain concept, use the term as defined in `CONTEXT.md`. Don't drift to
+When your output names a domain concept, use the term as defined in `GLOSSARY.md`. Don't drift to
 synonyms the glossary explicitly avoids. Missing concept = signal for `/domain-modeling`.
 
 ## Writing conventions
